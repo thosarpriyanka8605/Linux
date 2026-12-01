@@ -1,0 +1,8 @@
+* * * * * /bin/bash /root/crontab/project/backup.sh
+
+* * * * * cd /root/crontab/project && date >> date.log
+
+*/2 * * * * df -h >> /tmp/disk.log
+
+*/3 * * * * free -h >> /tmp/memory.log
+
